@@ -43,6 +43,8 @@ To create all the components for a sticker you will need a particle file, model 
             └── example_sticker.png                  // particle texture. Only required if the particle file uses a custom texture
 ```
 
+**IMPORTANT**: The model and texture files MUST be under the `fireworkcapsules` namespace.
+
 When creating the particle, note that the identifier should match the same id, while the texture should be `fireworkcapsules:textures/particles/example_sticker` (note the plural).
 
 In the language file make sure you also have the following keys.
